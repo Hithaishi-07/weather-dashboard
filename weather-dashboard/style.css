@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e2937);
+  color: #e2e8f0;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  background: linear-gradient(to right, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.search-container {
+  display: flex;
+  max-width: 500px;
+  margin: 0 auto;
+  background: #1e2937;
+  border-radius: 50px;
+  padding: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#city-input {
+  flex: 1;
+  border: none;
+  background: none;
+  padding: 14px 20px;
+  font-size: 1.1rem;
+  color: white;
+  outline: none;
+}
+
+#search-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#search-btn:hover {
+  background: #2563eb;
+  transform: scale(1.05);
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.loading {
+  color: #60a5fa;
+}
+
+.error {
+  background: #7f1d1d;
+  color: #fda4af;
+}
+
+#weather-info {
+  text-align: center;
+}
+
+.location h2 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+#time {
+  color: #94a3b8;
+  font-size: 1.1rem;
+}
+
+.current-weather {
+  margin: 30px 0;
+}
+
+#temperature {
+  font-size: 5.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+#condition {
+  font-size: 1.4rem;
+  color: #cbd5e1;
+  margin-top: 10px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.detail-card {
+  background: #1e2937;
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+
+.detail-card:hover {
+  transform: translateY(-5px);
+}
+
+.detail-card i {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  color: #60a5fa;
+}
+
+.hidden {
+  display: none !important;
+}
